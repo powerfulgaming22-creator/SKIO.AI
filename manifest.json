@@ -1,0 +1,13 @@
+
+{
+  "id": "./",
+  "name": "SKIO.AI",
+  "short_name": "SKIO.AI",
+  "description": "Smart Knowledge Intelligence Oracle",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080B18",
+  "theme_color": "#15102E"
+}

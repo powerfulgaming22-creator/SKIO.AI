@@ -21,6 +21,28 @@
       "sizes": "512x512",
       "type": "image/png"
     }
+  ],
+  "screenshots": [
+    {
+      "src": "skio-home.png",
+      "sizes": "768x1536",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "SKIO.AI Home"
+    },
+    {
+      "src": "skio-Learing.png",
+      "sizes": "768x1536",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Learning Features"
+    },
+    {
+      "src": "skio-chat.png",
+      "sizes": "768x1536",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "SKIO.AI Chat"
+    }
   ]
 }
-
